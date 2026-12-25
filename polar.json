@@ -1,15 +1,19 @@
 {
-  "version": "5.0.0-alpha.7-polar.30",
+  "version": "6.1.0",
   "target": "windows-x64",
-  "windows_review": false,
   "test_release": true,
+  "windows_review": false,
+  "authenticode": false,
   "changes": [
-    "Тестовая версия Windows x64. Установщик без Authenticode. Проверка Defender для этой сборки не проводилась.",
-    "Новая лавандовая палитра по умолчанию, обновлённые значки LMK для Windows, установщика и панели. Ранее выбранная тема сохраняется."
+    "Тестовая версия. Подпись LMK проверяется приложением. Установщик без сертификата Windows (Authenticode).",
+    "LMK Desktop 6.1",
+    "Единый журнал поднятий, выдачи, ответов и завершённых задач с поиском и фильтрами.",
+    "В новых очередях LMK напоминает о неподтверждённых отправках. Автовыдача и ответы по умолчанию выключены.",
+    "Один переключатель автоподнятия, пояснения к правилам и отмена несохранённых изменений."
   ],
-  "blob": "a2a582f368f36be5841f463c25124b22c4afb423",
-  "zip_sha256": "793fac81683d5fae68b81b0394f1f6903d998e4500817c2ecaf545a97ba57c11",
-  "exe_sha256": "c3a1826e12e9548f3cf781369da516fafe1d251db229bec018cd9546ebe28d86",
-  "download": "LMK-Desktop-5.0.0-alpha.7-polar.30-x64-Setup.zip",
-  "download_sha256": "b8e256fc89c0dfa04b44d582a58828914fea8659bec9e209ebce19cee3b8717a"
+  "blob": "87434c0bf621347b798a94716dcb7b3864c5fe10",
+  "zip_sha256": "01b654e2d4acd4cdd90aac76d4ae5bdde2b3afef651c877561d0425fa26442db",
+  "exe_sha256": "6f178d6f3f5789a9ba46d34c432e36b192dbe8e5dc9814e04965d3cee5135179",
+  "download": "LMK-Desktop-6.1.0-x64-Setup.zip",
+  "download_sha256": "b051f3bddf0c329ede18820bc909d3a48d5fa5a4286313b60f0792cac3bdc52c"
 }
