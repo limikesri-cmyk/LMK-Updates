@@ -1,17 +1,15 @@
 {
-  "version": "5.0.0-alpha.7-polar.29",
+  "version": "5.0.0-alpha.7-polar.30",
   "target": "windows-x64",
   "windows_review": false,
   "test_release": true,
   "changes": [
     "Тестовая версия Windows x64. Установщик без Authenticode. Проверка Defender для этой сборки не проводилась.",
-    "Исправлен запуск NEXUS на версиях WebView2 без AbortSignal.timeout. Диагностика тоже работает без этого метода.",
-    "При временной недоступности локального ядра приложение автоматически повторяет чтение состояния до двух раз.",
-    "Экран запуска различает тайм-аут, отказ доступа, неверный ответ ядра и ошибку интерфейса."
+    "Новая лавандовая палитра по умолчанию, обновлённые значки LMK для Windows, установщика и панели. Ранее выбранная тема сохраняется."
   ],
-  "blob": "2c06b7fe0769778b29c04a11735bd79bc621977b",
-  "zip_sha256": "b4e3f65342ab0a2526a932c3c321646e397f8163ce3af28bd44f5eec791f68cb",
-  "exe_sha256": "3c3f4888c08826c537a44ed9a4bafc9e93a1ad0c68e5f5c53e6b57d0a335157d",
-  "download": "LMK-Desktop-5.0.0-alpha.7-polar.29-x64-Setup.zip",
-  "download_sha256": "1058a1851feb99d8cb2a4d01049d4831d486ed3cc96ab730aba54d9418838382"
+  "blob": "a2a582f368f36be5841f463c25124b22c4afb423",
+  "zip_sha256": "793fac81683d5fae68b81b0394f1f6903d998e4500817c2ecaf545a97ba57c11",
+  "exe_sha256": "c3a1826e12e9548f3cf781369da516fafe1d251db229bec018cd9546ebe28d86",
+  "download": "LMK-Desktop-5.0.0-alpha.7-polar.30-x64-Setup.zip",
+  "download_sha256": "b8e256fc89c0dfa04b44d582a58828914fea8659bec9e209ebce19cee3b8717a"
 }
