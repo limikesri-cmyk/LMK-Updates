@@ -1,7 +1,7 @@
 {
-  "version": "6.3.7",
-  "file": "LMK-Desktop-6.3.7-x64-Setup.zip",
-  "sha256": "7e7f9f7d3773193b474e233ef1dc944779c4f8bdd7fa75541213609c94f7887a",
-  "manifest": "{\"version\":\"6.3.7\",\"target\":\"windows-x64\",\"test_release\":true,\"windows_review\":true,\"authenticode\":false,\"changes\":[\"Тестовая версия. Подпись LMK проверяется приложением. Установщик без сертификата Windows (Authenticode).\",\"LMK Desktop 6.3.7\",\"Проверка двух доверенных подписей запускается параллельно. Приложение выбирает новейший проверенный выпуск.\",\"На кнопке обновления в настройках и уведомлении виден номер целевой версии. После установки LMK перезапустится.\"],\"blob\":\"3a6a023a01a1354ba3e682ec3d55ceb49296d312\",\"zip_sha256\":\"6cb3f84f59d1e6d76b972e7de7eb9039b6b659dfa8bf7a8b86c7dd211e2189d5\",\"exe_sha256\":\"30604718ae746cd48a46b0bc194cd02218854d3da6827f664234d524cdd2ae04\",\"download\":\"LMK-Desktop-6.3.7-x64-Setup.zip\",\"download_sha256\":\"7e7f9f7d3773193b474e233ef1dc944779c4f8bdd7fa75541213609c94f7887a\"}",
-  "signature": "4cb7167d144959cbbd60e046a27236313350fe1cac9e3feb56e8f2f3b068a96926007557da5359873178e207b6a1954174d0bc1fa4ec0d09541dc0792520ff01"
+  "version": "6.8.0",
+  "file": "LMK-Desktop-6.8.0-x64-Setup.zip",
+  "sha256": "7a0eeeee02e077ddfe0cf74345454234d7febabd2824c03ed906e69017a67761",
+  "manifest": "{\"version\":\"6.8.0\",\"target\":\"windows-x64\",\"test_release\":true,\"windows_review\":true,\"authenticode\":false,\"changes\":[\"Тестовая версия. Подпись LMK проверяется приложением. Установщик без сертификата Windows (Authenticode).\",\"LMK Desktop 6.8\",\"В каталоге остался LMK AutoSMM. Упрощена настройка поставщиков и привязка лотов. Сторонние плагины больше не запускаются, сохранённые данные остаются на устройстве.\",\"Добавлены ответы на отзывы по оценкам и выбор валюты обзора для каждого магазина.\",\"Обновлены сообщения, аватары, аналитика и подсказки NEXUS. В разделе «Рынок» можно сразу получить первый снимок цен.\"],\"blob\":\"5ef58a2f96551f00b5aabf115a53052c2535cf2c\",\"zip_sha256\":\"ea4c622c2054ba726c06550643d753d48864a9af19d8d06aa2d72f2ea02b179e\",\"exe_sha256\":\"129eeb4cb84980f84baaf08fc6069792a4cd481cc443d94315f27bd488e3915b\",\"download\":\"LMK-Desktop-6.8.0-x64-Setup.zip\",\"download_sha256\":\"7a0eeeee02e077ddfe0cf74345454234d7febabd2824c03ed906e69017a67761\"}",
+  "signature": "640ce3ac4d31cbe5d708ee265bba3faebd754d39262df701efa97daf383460025f68b21f87b7e4ddb4ba9d4842959ce9e5efe636d969faf9b7c7e49769a9570c"
 }
