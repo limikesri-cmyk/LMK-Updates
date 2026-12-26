@@ -1,7 +1,7 @@
 {
-  "version": "6.3.6",
-  "file": "LMK-Desktop-6.3.6-x64-Setup.zip",
-  "sha256": "1076697bc7738998fd65ef3bd7640d090e4fcc2c8950fb49809eb6e1fd4fca2a",
-  "manifest": "{\"version\":\"6.3.6\",\"target\":\"windows-x64\",\"test_release\":true,\"windows_review\":true,\"authenticode\":false,\"changes\":[\"Тестовая версия. Подпись LMK проверяется приложением. Установщик без сертификата Windows (Authenticode).\",\"LMK Desktop 6.3.6\",\"Переход на подписанные обновления в общем канале LMK-Updates.\",\"Для перехода с 6.3.5 и старше установите эту версию вручную. Дальнейшие подписанные сборки доступны через панель.\"],\"blob\":\"3685f5114f7144b9af0e481af6f399dfc6dda25f\",\"zip_sha256\":\"4e7004a26d4295506a03577124ed81d9e2479298dd8e4510f994ebca52bcbcad\",\"exe_sha256\":\"86ce506f14df7d76dbb39047b2067959313a3794a61ba15b6d754e1b380b3399\",\"download\":\"LMK-Desktop-6.3.6-x64-Setup.zip\",\"download_sha256\":\"1076697bc7738998fd65ef3bd7640d090e4fcc2c8950fb49809eb6e1fd4fca2a\"}",
-  "signature": "12c5db95dd66d957dd7d521b52b2b655db9c416f86c3447ffd0a6e5ac3f6ce757aa6f2fd950850a0fa77817cbfb15202085b968fa670fdbcdc1cbeda8553510b"
+  "version": "6.3.7",
+  "file": "LMK-Desktop-6.3.7-x64-Setup.zip",
+  "sha256": "7e7f9f7d3773193b474e233ef1dc944779c4f8bdd7fa75541213609c94f7887a",
+  "manifest": "{\"version\":\"6.3.7\",\"target\":\"windows-x64\",\"test_release\":true,\"windows_review\":true,\"authenticode\":false,\"changes\":[\"Тестовая версия. Подпись LMK проверяется приложением. Установщик без сертификата Windows (Authenticode).\",\"LMK Desktop 6.3.7\",\"Проверка двух доверенных подписей запускается параллельно. Приложение выбирает новейший проверенный выпуск.\",\"На кнопке обновления в настройках и уведомлении виден номер целевой версии. После установки LMK перезапустится.\"],\"blob\":\"3a6a023a01a1354ba3e682ec3d55ceb49296d312\",\"zip_sha256\":\"6cb3f84f59d1e6d76b972e7de7eb9039b6b659dfa8bf7a8b86c7dd211e2189d5\",\"exe_sha256\":\"30604718ae746cd48a46b0bc194cd02218854d3da6827f664234d524cdd2ae04\",\"download\":\"LMK-Desktop-6.3.7-x64-Setup.zip\",\"download_sha256\":\"7e7f9f7d3773193b474e233ef1dc944779c4f8bdd7fa75541213609c94f7887a\"}",
+  "signature": "4cb7167d144959cbbd60e046a27236313350fe1cac9e3feb56e8f2f3b068a96926007557da5359873178e207b6a1954174d0bc1fa4ec0d09541dc0792520ff01"
 }
