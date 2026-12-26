@@ -1,5 +1,7 @@
 {
-  "version": "6.3.5",
-  "file": "LMK-Desktop-6.3.5-x64-Setup.zip",
-  "sha256": "33987a712b5a46edf17c5978a3983f65ddaa2450544baf1ae18d9e0ab6fb7dcc"
+  "version": "6.3.6",
+  "file": "LMK-Desktop-6.3.6-x64-Setup.zip",
+  "sha256": "1076697bc7738998fd65ef3bd7640d090e4fcc2c8950fb49809eb6e1fd4fca2a",
+  "manifest": "{\"version\":\"6.3.6\",\"target\":\"windows-x64\",\"test_release\":true,\"windows_review\":true,\"authenticode\":false,\"changes\":[\"Тестовая версия. Подпись LMK проверяется приложением. Установщик без сертификата Windows (Authenticode).\",\"LMK Desktop 6.3.6\",\"Переход на подписанные обновления в общем канале LMK-Updates.\",\"Для перехода с 6.3.5 и старше установите эту версию вручную. Дальнейшие подписанные сборки доступны через панель.\"],\"blob\":\"3685f5114f7144b9af0e481af6f399dfc6dda25f\",\"zip_sha256\":\"4e7004a26d4295506a03577124ed81d9e2479298dd8e4510f994ebca52bcbcad\",\"exe_sha256\":\"86ce506f14df7d76dbb39047b2067959313a3794a61ba15b6d754e1b380b3399\",\"download\":\"LMK-Desktop-6.3.6-x64-Setup.zip\",\"download_sha256\":\"1076697bc7738998fd65ef3bd7640d090e4fcc2c8950fb49809eb6e1fd4fca2a\"}",
+  "signature": "12c5db95dd66d957dd7d521b52b2b655db9c416f86c3447ffd0a6e5ac3f6ce757aa6f2fd950850a0fa77817cbfb15202085b968fa670fdbcdc1cbeda8553510b"
 }
