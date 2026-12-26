@@ -1,7 +1,7 @@
 {
-  "version": "6.10.3",
-  "file": "LMK-Desktop-6.10.3-x64-Setup.zip",
-  "sha256": "95744c2b47d2082cd6e7d01144feea9d4fea21187d9237ebc765216da1063e4f",
-  "manifest": "{\"version\":\"6.10.3\",\"target\":\"windows-x64\",\"test_release\":true,\"windows_review\":true,\"authenticode\":false,\"changes\":[\"Тестовая версия. Подпись LMK проверяется приложением. Установщик без сертификата Windows (Authenticode).\",\"LMK Desktop 6.10.3\",\"Исправлено положение значка помощи при подключении FunPay и первом входе. Убраны лишние стрелки и свечение.\",\"Справка NEXUS закрывается вместе с окном. Улучшено расположение подсказок при изменении размера окна.\",\"При переключении разделов сокращён повторный поиск заголовков.\"],\"blob\":\"90dc83ce1b6fa67baafa2da8a337dddf9a457dcd\",\"zip_sha256\":\"a7c4fc00e468ce684a8954fe88320459450f894d1a9eb0e60a76b5b398a1d6f4\",\"exe_sha256\":\"d3d2f0370d312a010a71672f54d4552f492db07bf5d22030a1be19aaecd22e10\",\"download\":\"LMK-Desktop-6.10.3-x64-Setup.zip\",\"download_sha256\":\"95744c2b47d2082cd6e7d01144feea9d4fea21187d9237ebc765216da1063e4f\"}",
-  "signature": "8d2066060b41624e3e6b995b29af839415bda6ef40d13447e95061e3046d66b980941d7f64f507e4955d63190dcf5a0081fba0cc13b0363a9615f51df02c4700"
+  "version": "6.10.4",
+  "file": "LMK-Desktop-6.10.4-x64-Setup.zip",
+  "sha256": "662da041d52647d429ec256e7e5464e9f9322d2de981150bad5b608e9a2aeca1",
+  "manifest": "{\"version\":\"6.10.4\",\"target\":\"windows-x64\",\"test_release\":true,\"windows_review\":true,\"authenticode\":false,\"changes\":[\"Тестовая версия. Подпись LMK проверяется приложением. Установщик без сертификата Windows (Authenticode).\",\"LMK Desktop 6.10.4\",\"Уменьшен расход памяти при построении аналитики по одному или нескольким магазинам. Ускорен расчёт показателей и фоновых уведомлений.\",\"При запуске сохранённые даты заказов в основном формате больше не перезаписываются.\",\"Приложение сверяет подписанные данные обновления по двум адресам GitHub и предупреждает об устаревшем ответе в рамках текущего запуска.\"],\"blob\":\"9eacb4f69106f441a366c30225397eee6787eb4b\",\"zip_sha256\":\"515e6bcb57fc5214bfb66f896267a86cedf7bd932932853b12bdd33d7ea5ce08\",\"exe_sha256\":\"b9b185516435850d91943771b6f5d487fcf7f323b719a206d61f5f86db86d6f2\",\"download\":\"LMK-Desktop-6.10.4-x64-Setup.zip\",\"download_sha256\":\"662da041d52647d429ec256e7e5464e9f9322d2de981150bad5b608e9a2aeca1\"}",
+  "signature": "03a698180535f8d24b8418fe06d69e25dbb2f5b8535c26181374e383902cf1c7bc9c7adee78b5b8c3980bb37d1df75a396631548bd589ecac7aca70d5266f30f"
 }
