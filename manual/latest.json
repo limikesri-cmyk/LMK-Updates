@@ -1,7 +1,7 @@
 {
-  "version": "6.27.0",
-  "file": "LMK-Desktop-6.27.0-x64-Setup.zip",
-  "sha256": "5abac0f9b766598c7dd5866bbec8716e8284bf062978798daabd912d11ec5fb9",
-  "manifest": "{\"version\":\"6.27.0\",\"target\":\"windows-x64\",\"test_release\":true,\"windows_review\":true,\"authenticode\":false,\"changes\":[\"Тестовая версия. Подпись LMK проверяется приложением. Установщик без сертификата Windows (Authenticode).\",\"LMK Desktop 6.27.0\",\"Ускорено открытие очереди включения, отключения и удаления лотов. В окне виден текущий пакет до 20 лотов с диапазоном строк и общим прогрессом.\",\"При переключении страниц большого каталога приложение повторно использует порядок сортировки, если данные не изменились.\"],\"blob\":\"876e0a86c279c7d6fb9b84bd0bc4bd691d2cfca3\",\"zip_sha256\":\"3c352fcc9f46294b35f4871ebd34db2b616da3b576577848a5c2f176bce6cc40\",\"exe_sha256\":\"da293be60dee37bd513964e49112de02604e8bffa77f39ce7683377e5e39fbcd\",\"download\":\"LMK-Desktop-6.27.0-x64-Setup.zip\",\"download_sha256\":\"5abac0f9b766598c7dd5866bbec8716e8284bf062978798daabd912d11ec5fb9\"}",
-  "signature": "a05dc7955d4917ba42f17859e1a268dc34bd6d1a980c37b2a6f1729cb8c99b4b0869f83b5b0c45374fd8e32feab0394d3c40e54529e211e7d3db734f9409b00e"
+  "version": "6.28.0",
+  "file": "LMK-Desktop-6.28.0-x64-Setup.zip",
+  "sha256": "c249c6c734668cbaa82b3ea9fc9f280a8a66c7c160c714d333ca28214d4e2f41",
+  "manifest": "{\"version\":\"6.28.0\",\"target\":\"windows-x64\",\"test_release\":true,\"windows_review\":true,\"authenticode\":false,\"changes\":[\"Тестовая версия. Подпись LMK проверяется приложением. Установщик без сертификата Windows (Authenticode).\",\"LMK Desktop 6.28.0\",\"Ускорены поиск и выбор лотов в больших каталогах. При вводе запроса список категорий остаётся на месте.\",\"При обновлении каталога сохраняется выбор существующих лотов, включая скрытые фильтром. Исчезнувшие лоты снимаются с выбора.\"],\"blob\":\"b499df7c384741dc3d098fd9c410d50d5a269149\",\"zip_sha256\":\"cc951e01cf7f030c2c1a3703bdd7b5adbeb9e32855c538f44fadd8698d91298a\",\"exe_sha256\":\"55ccc354f59b09e24ca10db48658b4b5271f366e9e71e958fd02b1fafaf2a20a\",\"download\":\"LMK-Desktop-6.28.0-x64-Setup.zip\",\"download_sha256\":\"c249c6c734668cbaa82b3ea9fc9f280a8a66c7c160c714d333ca28214d4e2f41\"}",
+  "signature": "84bacc62b1b743b8017a95d9585ea8f53dfceabad43cfe869ede5263cfdf4ba9e929bce347224d9901d483d59cefa6f375559fed9828fab5c7af466c6ed8620b"
 }
