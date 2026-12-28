@@ -1,7 +1,7 @@
 {
-  "version": "6.25.0",
-  "file": "LMK-Desktop-6.25.0-x64-Setup.zip",
-  "sha256": "5d07c1d1c2668cd32bfe91b61cc57c1425f7476c7fc5c82fb05d83ae81fa13bb",
-  "manifest": "{\"version\":\"6.25.0\",\"target\":\"windows-x64\",\"test_release\":true,\"windows_review\":true,\"authenticode\":false,\"changes\":[\"Тестовая версия. Подпись LMK проверяется приложением. Установщик без сертификата Windows (Authenticode).\",\"LMK Desktop 6.25.0\",\"Обновили карточки показателей и отступы в обзоре. Сетка финансового отчёта подстраивается под ширину окна.\",\"В обзоре и аналитике период можно менять стрелками, Home и End. Индикатор плавно перемещается за выбором.\",\"При быстром переключении периодов аналитика рассчитывает только последний выбранный диапазон.\"],\"blob\":\"70c268bcac31922b91f41ce47efb76d7f54c32d0\",\"zip_sha256\":\"6ec437d8b9d60b9f4c93f6e33cf3d46a16566a593df3e954cd807482d2df9185\",\"exe_sha256\":\"ba06d67bf4928529c15eb9380e6ea88b1d6c089d468e1500cd1d71a33df5e26a\",\"download\":\"LMK-Desktop-6.25.0-x64-Setup.zip\",\"download_sha256\":\"5d07c1d1c2668cd32bfe91b61cc57c1425f7476c7fc5c82fb05d83ae81fa13bb\"}",
-  "signature": "4c89e6f70d790a229ba550d32155fd8681b2dc68b51fd5c917a0e815e55868309354662c3146a34d04625551a116abe73a22736c240346916717744eb1825c08"
+  "version": "6.26.0",
+  "file": "LMK-Desktop-6.26.0-x64-Setup.zip",
+  "sha256": "70c9be701abf970e3123d109f84c2d8dca8dafcea2778d547ffa4f01384dff59",
+  "manifest": "{\"version\":\"6.26.0\",\"target\":\"windows-x64\",\"test_release\":true,\"windows_review\":true,\"authenticode\":false,\"changes\":[\"Тестовая версия. Подпись LMK проверяется приложением. Установщик без сертификата Windows (Authenticode).\",\"LMK Desktop 6.26.0\",\"В себестоимости заказов клавиши Enter и Shift+Enter переходят между суммами даже на соседних страницах.\",\"Последнее массовое заполнение можно отменить без потери ручных правок. При сохранении окно покажет ошибочную сумму.\",\"Обновлены отступы в формах, подсветка строк и управление таблицами с клавиатуры.\"],\"blob\":\"c680b193ef1c2d683404fc2865b842aa73169281\",\"zip_sha256\":\"6629ebbbbd8fca3251a8abda1467cc3e2a2aa5eeba497b978a09395f02764d23\",\"exe_sha256\":\"37fed7f2b07ac3ff5857fc55b51edff3cf4a9b754338cfbba4788bda9472bb4c\",\"download\":\"LMK-Desktop-6.26.0-x64-Setup.zip\",\"download_sha256\":\"70c9be701abf970e3123d109f84c2d8dca8dafcea2778d547ffa4f01384dff59\"}",
+  "signature": "e8517b4375aa489a2b3426d28d6c553c3d316d871ff91cc138c4b3e6f4b638c717491b8e87316f933e29736ee126299d0f59c8ba57f96d60d2709de98560c903"
 }
