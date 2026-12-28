@@ -1,7 +1,7 @@
 {
-  "version": "6.24.0",
-  "file": "LMK-Desktop-6.24.0-x64-Setup.zip",
-  "sha256": "bcba3f43cf70449daa07920f8c602f4add4c39b2812dfd53d18a9f07c0f9364e",
-  "manifest": "{\"version\":\"6.24.0\",\"target\":\"windows-x64\",\"test_release\":true,\"windows_review\":true,\"authenticode\":false,\"changes\":[\"Тестовая версия. Подпись LMK проверяется приложением. Установщик без сертификата Windows (Authenticode).\",\"LMK Desktop 6.24.0\",\"Плагины · обновление AutoSMM через каталог без переустановки LMK. Проверяются подпись, версия и совместимость.\",\"При неизменных разрешениях сохраняется состояние очереди, настройки и активные заказы. Доступен откат к предыдущей проверенной версии.\",\"AutoSMM 0.12.0 · обновлены стандартные сообщения покупателю. Пользовательские шаблоны сохраняются.\"],\"blob\":\"5b4a375f2567a5c51a41e0cfe48a08c94a8139e5\",\"zip_sha256\":\"8cf24c61b38890d4fefdbbe79e3ee02b215d275e0b4e398dadd24fb705d8864a\",\"exe_sha256\":\"94167558f68ba7f678c4106e67db6a006d76ec8558ce502b413633d84556ad13\",\"download\":\"LMK-Desktop-6.24.0-x64-Setup.zip\",\"download_sha256\":\"bcba3f43cf70449daa07920f8c602f4add4c39b2812dfd53d18a9f07c0f9364e\"}",
-  "signature": "29afb2fd73f1de51467e81e42e6bb8a02ecb7c602dc52f16bebd85db3a31b38c31d18ec548b3cd3c952179e8204eebfff79fb310521a4d627551d5b497d1490b"
+  "version": "6.25.0",
+  "file": "LMK-Desktop-6.25.0-x64-Setup.zip",
+  "sha256": "5d07c1d1c2668cd32bfe91b61cc57c1425f7476c7fc5c82fb05d83ae81fa13bb",
+  "manifest": "{\"version\":\"6.25.0\",\"target\":\"windows-x64\",\"test_release\":true,\"windows_review\":true,\"authenticode\":false,\"changes\":[\"Тестовая версия. Подпись LMK проверяется приложением. Установщик без сертификата Windows (Authenticode).\",\"LMK Desktop 6.25.0\",\"Обновили карточки показателей и отступы в обзоре. Сетка финансового отчёта подстраивается под ширину окна.\",\"В обзоре и аналитике период можно менять стрелками, Home и End. Индикатор плавно перемещается за выбором.\",\"При быстром переключении периодов аналитика рассчитывает только последний выбранный диапазон.\"],\"blob\":\"70c268bcac31922b91f41ce47efb76d7f54c32d0\",\"zip_sha256\":\"6ec437d8b9d60b9f4c93f6e33cf3d46a16566a593df3e954cd807482d2df9185\",\"exe_sha256\":\"ba06d67bf4928529c15eb9380e6ea88b1d6c089d468e1500cd1d71a33df5e26a\",\"download\":\"LMK-Desktop-6.25.0-x64-Setup.zip\",\"download_sha256\":\"5d07c1d1c2668cd32bfe91b61cc57c1425f7476c7fc5c82fb05d83ae81fa13bb\"}",
+  "signature": "4c89e6f70d790a229ba550d32155fd8681b2dc68b51fd5c917a0e815e55868309354662c3146a34d04625551a116abe73a22736c240346916717744eb1825c08"
 }
