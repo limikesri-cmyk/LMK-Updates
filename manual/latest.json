@@ -1,7 +1,7 @@
 {
-  "version": "6.34.3",
-  "file": "LMK-Desktop-6.34.3-x64-Setup.zip",
-  "sha256": "05d58a299fb8aec0c43b0f8d86d52ce8b1e9a885ec3c472495a287239894907d",
-  "manifest": "{\"version\":\"6.34.3\",\"target\":\"windows-x64\",\"test_release\":true,\"windows_review\":true,\"authenticode\":false,\"changes\":[\"Тестовая версия. Подпись LMK проверяется приложением. Установщик без сертификата Windows (Authenticode).\",\"LMK Desktop 6.34.3\",\"Полноэкранный анонс проверенного обновления при входе: фирменный баннер NEXUS, список изменений и удобные действия.\",\"Новые компактные уведомления слева внизу о версиях, вышедших во время работы, без блокировки интерфейса.\",\"Отдельные уведомления о новых подписанных версиях только установленных плагинов. Установка по-прежнему требует подтверждения.\"],\"blob\":\"5a7bbed80a9d177521ed480049657795954ee6d9\",\"zip_sha256\":\"7a396d59decd38d33e88416bc700f9f56dc19863fd96b6f1872f1939ca680e19\",\"exe_sha256\":\"ff3dca9c47fe4ced561aff2d6c81058a2200520b13da5891cb94c9fbfd284271\",\"download\":\"LMK-Desktop-6.34.3-x64-Setup.zip\",\"download_sha256\":\"05d58a299fb8aec0c43b0f8d86d52ce8b1e9a885ec3c472495a287239894907d\"}",
-  "signature": "3ed97d8d47084061bf9919cdff19120ee8dc2042189566f6397f88664a15fa34df504310d6fdd143d4b273def560db86e0e3e3f3ed6b0810b1d914e9a1c65e08"
+  "version": "6.34.4",
+  "file": "LMK-Desktop-6.34.4-x64-Setup.zip",
+  "sha256": "bf494e1e5176ed7f80f49c02c9115823ce3f1209405a12eb5c6193f8d3fc8055",
+  "manifest": "{\"version\":\"6.34.4\",\"target\":\"windows-x64\",\"test_release\":true,\"windows_review\":true,\"authenticode\":false,\"changes\":[\"Тестовая версия. Подпись LMK проверяется приложением. Установщик без сертификата Windows (Authenticode).\",\"LMK Desktop 6.34.4\",\"Новая зимняя панорама со снеговиком, подарками и нарядной елью на заставке, в обзоре и каталоге плагинов.\",\"NEXUS в стеклянном шаре, объёмный снег и украшения в заголовках и вкладках.\",\"Включите «Оформление → Эффекты → Новогодний режим → Праздничный акцент». Для спокойного оформления выберите деликатный режим.\"],\"blob\":\"b57724446ac2b2983a1bfafe748ac1d91bc5b6fb\",\"zip_sha256\":\"75b03c63107eebd5e0ee8928c841b3fbad59d90484283ea5bd9a90a4f94e10d7\",\"exe_sha256\":\"0de9d7ff6793f92253ffbd3897de60860aa77e152f7fb8cc66ac05fd9e916f49\",\"download\":\"LMK-Desktop-6.34.4-x64-Setup.zip\",\"download_sha256\":\"bf494e1e5176ed7f80f49c02c9115823ce3f1209405a12eb5c6193f8d3fc8055\"}",
+  "signature": "3b7365bd2682070a878472ea2ab1ee939cf1ac0a564345ad4db16327b86341b1eac715986863def102cd8a459e1be3a89ec2316442ea229dd90ee1d86475130f"
 }
